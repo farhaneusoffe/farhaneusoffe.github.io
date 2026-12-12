@@ -168,3 +168,27 @@ if (reduced) {
     }, { rootMargin: '300px' }).observe(wrap);
   });
 })();
+
+// "You" cursor: a Figma-style arrow and name tag that replaces the mouse pointer on desktop.
+(function () {
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  var keepNative = '.g-grid a, input, textarea, select, [contenteditable]';
+  var cur = document.createElement('div');
+  cur.className = 'you-cursor';
+  cur.setAttribute('aria-hidden', 'true');
+  cur.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20"><path d="M2 2 L18 8.9 L10.8 11 L7.9 18.4 Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span>You</span>';
+  document.body.appendChild(cur);
+  var root = document.documentElement;
+  root.classList.add('has-you-cursor');
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    cur.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+    var native = e.target.closest && e.target.closest(keepNative);
+    cur.classList.toggle('is-on', !native);
+    root.classList.toggle('native-cursor', !!native);
+  }, { passive: true });
+  document.addEventListener('pointerdown', function () { cur.classList.add('is-down'); });
+  document.addEventListener('pointerup', function () { cur.classList.remove('is-down'); });
+  document.addEventListener('mouseout', function (e) { if (!e.relatedTarget) cur.classList.remove('is-on'); });
+  window.addEventListener('blur', function () { cur.classList.remove('is-on'); });
+})();

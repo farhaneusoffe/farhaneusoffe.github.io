@@ -900,7 +900,7 @@ p:last-child { margin-bottom: 0; }
 /* Floating "Farhan" collaborator cursor in the homepage hero */
 .home-hero { position: relative; }
 .me-cursor { position: absolute; left: calc(50% + 336px); top: 196px; display: flex; align-items: center; gap: 6px; pointer-events: none; z-index: 2; animation: me-wander 12s ease-in-out infinite; }
-.me-cursor svg { position: absolute; left: -14px; top: -14px; filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.4)); }
+.me-cursor svg { position: absolute; left: -18px; top: -18px; filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.4)); }
 .me-cursor img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; display: block; border: 2px solid var(--white); box-shadow: 0 2px 8px rgba(25, 29, 33, 0.24); }
 .me-cursor span { padding: 4px 10px; border-radius: 999px; background: var(--accent); color: var(--white); border: 1.5px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); font: 700 12px/16px var(--body); white-space: nowrap; }
 @keyframes me-wander {
@@ -912,3 +912,11 @@ p:last-child { margin-bottom: 0; }
 }
 @media (max-width: 1100px) { .me-cursor { display: none; } }
 @media (prefers-reduced-motion: reduce) { .me-cursor { animation: none; } }
+
+/* "You" cursor that follows the mouse (added by js/site.js on desktop only) */
+html.has-you-cursor:not(.native-cursor), html.has-you-cursor:not(.native-cursor) * { cursor: none !important; }
+.you-cursor { position: fixed; left: 0; top: 0; z-index: 2147483000; pointer-events: none; opacity: 0; transition: opacity 150ms ease-out; will-change: transform; }
+.you-cursor.is-on { opacity: 1; }
+.you-cursor svg { display: block; margin: -2px 0 0 -2px; fill: var(--accent); filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.45)); transform-origin: 2px 2px; transition: transform 120ms ease-out; }
+.you-cursor.is-down svg { transform: scale(0.86); }
+.you-cursor span { position: absolute; left: 14px; top: 17px; padding: 3px 7px; border-radius: 2px 8px 8px 8px; background: var(--accent); color: var(--white); font: 600 11px/14px var(--body); letter-spacing: 0.01em; white-space: nowrap; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); }
