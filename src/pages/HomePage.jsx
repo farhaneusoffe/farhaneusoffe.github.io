@@ -82,7 +82,7 @@ export default function HomePage() {
             <p className="soft">In 2023, I joined myFirst as a UI designer, mostly just doing the pixels. Bit by bit, I took on more of Circle, until the whole app was mine to look after. That's how I became UI/UX Lead.</p>
             <p className="soft">These days, my product manager and I shape every new feature together, and I lead the design. I hand our developers prototypes they can click through, and I'm moving our design system from Figma into real code, so we all build from the same parts. Yearbook 2026 was the first project I designed fully in code.</p>
             <p className="soft">Branding still shapes how I look at a screen: the hierarchy, the type, the little things that should match. AI is part of how I work now too. I use Codex and Claude to turn my Figma designs into working prototypes, then review them in the browser. We're a design team of four, and I mentor our junior designer.</p>
-            <p className="signoff">Thanks for stopping by.<span>Farhan</span></p>
+            <p className="signoff">Thanks for stopping by.</p>
             <div className="actions" style={{ marginTop: "32px" }}>
               <a className="button" href={CV} download>Download CV</a>
               <a className="button outline" href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
