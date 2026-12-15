@@ -907,3 +907,15 @@ html.has-you-cursor:not(.native-cursor), html.has-you-cursor:not(.native-cursor)
 /* Sign-off at the end of About me */
 .signoff { margin: 24px 0 0; color: var(--soft); }
 .signoff span { display: block; width: max-content; margin-top: 4px; font: 700 32px/40px var(--display); letter-spacing: -0.02em; color: var(--accent-ink); transform: rotate(-3deg); transform-origin: left center; }
+
+/* Homepage hero: name and role, highlights, and the two main actions */
+.hello .role { padding-left: 12px; border-left: 1px solid var(--line); font: 500 16px/24px var(--body); letter-spacing: 0; color: var(--soft); }
+.hero-proof { list-style: none; margin: 24px auto 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.hero-proof li { font: 500 14px/20px var(--body); color: var(--accent-ink); background: var(--accent-tint); border-radius: 12px; padding: 6px 12px; }
+.hero-proof b { font-weight: 700; }
+.home-hero .actions { margin-top: 32px; }
+.home-hero .lead { text-wrap: pretty; }
+@media (max-width: 560px) {
+  .hello { flex-wrap: wrap; row-gap: 4px; }
+  .hello .role { flex-basis: 100%; padding-left: 0; border-left: 0; }
+}

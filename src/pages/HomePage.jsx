@@ -57,13 +57,22 @@ export default function HomePage() {
   return (
     <>
     <section className="panel home-hero">
-      <p className="hello">Hi, <span className="chip"><img src="assets/me/farhan-chip.jpg" alt="" /></span> I'm Farhan</p>
+      <p className="hello"><span className="chip"><img src="assets/me/farhan-chip.jpg" alt="" /></span> Farhan Yusoff<span className="role">UI/UX Lead at myFirst</span></p>
       <h1>
         <span>From brand designer to product lead,</span>
         {" "}
         <span>designing for families.</span>
       </h1>
-      <p className="lead">I'm a designer based in Johor Bahru, Malaysia. At myFirst, I lead the design of Circle, the app that keeps parents and their kids connected across our digital devices.</p>
+      <p className="lead">I lead the design of Circle, the family app behind myFirst digital devices, and the design system it is built on.</p>
+      <ul className="hero-proof" aria-label="Highlights">
+        <li>IFA Innovation Award 2026 Honoree</li>
+        <li><b>100K+</b> downloads on Google Play</li>
+        <li>Work shown at CES 2025 and 2026</li>
+      </ul>
+      <div className="actions center">
+        <a className="button" href="#case-studies">See case studies</a>
+        <a className="button outline" href={CV} download>Download CV</a>
+      </div>
     </section>
     <section className="section" id="case-studies">
       <div className="wrap">
