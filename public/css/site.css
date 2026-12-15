@@ -563,9 +563,6 @@ p:last-child { margin-bottom: 0; }
 }
 
 /* Outcome chips on the homepage case cards */
-.case-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-.case-facts > span { font: 500 13px/20px var(--body); color: var(--accent-ink); background: color-mix(in srgb, var(--accent-ink) 8%, #fff); border-radius: 12px; padding: 4px 12px; }
-.case-facts b { font-weight: 700; }
 
 /* Figma to code steps (design system case study) */
 .steps .layer { gap: 8px; }

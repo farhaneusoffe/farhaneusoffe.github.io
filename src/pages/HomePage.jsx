@@ -14,7 +14,6 @@ const CASES = [
     eyebrow: 'Mobile application',
     title: 'Circle app',
     text: 'The family app behind myFirst digital devices: location, chat and sharing in one place.',
-    facts: [<><b>100K+</b> downloads on Google Play</>, 'IFA Innovation Award 2026 Honoree'],
   },
   {
     href: 'system.html',
@@ -23,7 +22,6 @@ const CASES = [
     eyebrow: 'Design system',
     title: 'Circle Design System',
     text: 'The colours, icons and components every Circle screen is built from, now moving from Figma into code.',
-    facts: ['Figma to code, in progress', <><b>486</b> icons</>, <><b>13</b> component families</>],
   },
   {
     href: 'mino.html',
@@ -32,7 +30,6 @@ const CASES = [
     eyebrow: 'AI feature',
     title: 'MinoPedia',
     text: "An AI companion that answers children's questions safely, in words they understand.",
-    facts: [<><b>61 to 836</b> parent insights a month after the setup redesign</>],
   },
   {
     href: 'yearbook.html',
@@ -41,7 +38,6 @@ const CASES = [
     eyebrow: 'Recap experience',
     title: 'Yearbook 2026',
     text: "Circle's first Yearbook: a reel that plays a family's year back to them and ends with a card made to share.",
-    facts: ['Every number from real data', <><b>7</b> Circle style badges</>],
   },
   {
     href: 'graphic.html',
