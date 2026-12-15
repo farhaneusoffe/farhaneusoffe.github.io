@@ -901,8 +901,6 @@ html.has-you-cursor:not(.native-cursor), html.has-you-cursor:not(.native-cursor)
 .you-cursor svg { display: block; margin: -2px 0 0 -2px; fill: var(--accent); filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.45)); transform-origin: 2px 2px; transition: transform 120ms ease-out; }
 .you-cursor.is-down svg { transform: scale(0.86); }
 
-/* Closing line at the end of About me */
-.signoff { margin: 24px 0 0; color: var(--soft); }
 
 /* Homepage hero: name and role, and the two main actions */
 .hello .role { padding-left: 12px; border-left: 1px solid var(--line); font: 500 16px/24px var(--body); letter-spacing: 0; color: var(--soft); }
