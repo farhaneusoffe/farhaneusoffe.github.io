@@ -63,7 +63,7 @@ export default function HomePage() {
         {" "}
         <span>designing for families.</span>
       </h1>
-      <p className="lead">UI/UX Lead at myFirst, where I design Circle, the family app behind myFirst digital devices, and the design system it is built on.</p>
+      <p className="lead">I'm a designer based in Johor Bahru, Malaysia. At myFirst, I lead the design of Circle, the app that keeps parents and their kids connected across our digital devices.</p>
     </section>
     <section className="section" id="case-studies">
       <div className="wrap">
@@ -77,10 +77,12 @@ export default function HomePage() {
       <div className="wrap">
         <div className="about">
           <div>
-            <h2>About me</h2>
-            <p>I'm the UI/UX Lead at myFirst. I design Circle, the app that keeps families connected across all our digital devices. I joined designing screens, and over time I took on more of the app until I owned its design.</p>
-            <p className="soft">Most days I work closely with the wider team. I shape new features with our product managers, hand developers clickable prototypes they can build from, and look after the design system I built, so design, development and QA all work from the same source. In our design team of four, I also mentor our junior designer.</p>
-            <p className="soft">Before product, I spent nine years in graphic design and branding, and it still shapes how I think about hierarchy, type and consistency. These days AI is part of how I work too: I use Codex and Claude to turn Figma designs into working prototypes, then review them in the browser.</p>
+            <h2>A bit about me</h2>
+            <p>I started out in 2014 as a graphic designer. For nine years, I made logos, packaging and campaigns for all kinds of brands, from pharmacies to restaurants.</p>
+            <p className="soft">In 2023, I joined myFirst as a UI designer, mostly just doing the pixels. Bit by bit, I took on more of Circle, until the whole app was mine to look after. That's how I became UI/UX Lead.</p>
+            <p className="soft">These days, my product manager and I shape every new feature together, and I lead the design. I hand our developers prototypes they can click through, and I'm moving our design system from Figma into real code, so we all build from the same parts. Yearbook 2026 was the first project I designed fully in code.</p>
+            <p className="soft">Branding still shapes how I look at a screen: the hierarchy, the type, the little things that should match. AI is part of how I work now too. I use Codex and Claude to turn my Figma designs into working prototypes, then review them in the browser. We're a design team of four, and I mentor our junior designer.</p>
+            <p className="signoff">Thanks for stopping by.<span>Farhan</span></p>
             <div className="actions" style={{ marginTop: "32px" }}>
               <a className="button" href={CV} download>Download CV</a>
               <a className="button outline" href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a>
