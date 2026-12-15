@@ -55,9 +55,9 @@ export default function HomePage() {
     <section className="panel home-hero">
       <p className="hello"><span className="chip"><img src="assets/me/farhan-chip.jpg" alt="" /></span> Farhan Yusoff<span className="role">UI/UX Lead at myFirst</span></p>
       <h1>
-        <span>From brand designer to product lead,</span>
+        <span>From brand designer</span>
         {" "}
-        <span>designing for families.</span>
+        <span>to UI/UX lead.</span>
       </h1>
       <p className="lead">I'm a product designer. I spent nine years in branding before moving into product, and today I design in code, with AI as part of how I work.</p>
       <div className="actions center">
