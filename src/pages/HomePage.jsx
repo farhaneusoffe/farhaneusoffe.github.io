@@ -63,11 +63,11 @@ export default function HomePage() {
         {" "}
         <span>designing for families.</span>
       </h1>
-      <p className="lead">I lead the design of Circle, the family app behind myFirst digital devices, and the design system it is built on.</p>
+      <p className="lead">I'm a product designer based in Johor Bahru, Malaysia. I spent nine years in branding before moving into product, and today I design in code, with AI as part of how I work.</p>
       <ul className="hero-proof" aria-label="Highlights">
-        <li>IFA Innovation Award 2026 Honoree</li>
-        <li><b>100K+</b> downloads on Google Play</li>
-        <li>Work shown at CES 2025 and 2026</li>
+        <li><b>9 years</b> in graphic design and branding</li>
+        <li>Designing in code with AI</li>
+        <li>Mentoring a junior designer</li>
       </ul>
       <div className="actions center">
         <a className="button" href="#case-studies">See case studies</a>
