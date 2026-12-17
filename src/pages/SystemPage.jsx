@@ -33,11 +33,11 @@ export default function SystemPage() {
         <div className="narrow">
           <span className="eyebrow">What I am doing now</span>
           <h3>Moving the system from Figma into code</h3>
-          <p className="soft">Figma shows what a component looks like. Code shows how it behaves. I am rebuilding the Circle Design System in real code, starting with a coded reference of the whole library.</p>
+          <p className="soft">Figma shows what a component looks like. Code shows how it behaves. I am rebuilding the Circle Design System in real code. The coded reference now covers all six foundations and all 13 components.</p>
         </div>
         <figure className="evidence shot" style={{ marginTop: "32px" }}>
-          <img src="assets/ds/coded-colour.png" width="1760" height="1100" alt="The Colour page of the coded Circle Design System: a table of colour tokens with their names, values and what each is used for" loading="lazy" />
-          <figcaption>Colour tokens in the coded reference, each with its name, value and use.</figcaption>
+          <img src="assets/ds/coded-colour.png" width="1760" height="1100" alt="The Colour page of the coded Circle Design System: a table of colour roles with their names, values and what each is used for" loading="lazy" />
+          <figcaption>Colour roles in the coded reference, each with its name, value and use.</figcaption>
         </figure>
         <div className="layers steps" style={{ marginTop: "32px" }}>
           <div className="layer">
@@ -61,6 +61,25 @@ export default function SystemPage() {
             <h4>One system in code</h4>
             <p>Designers and developers share one set of parts, and I can design and review real screens in the browser.</p>
           </div>
+        </div>
+      </div>
+    </section>
+    <section className="section">
+      <div className="wrap">
+        <div className="narrow">
+          <span className="eyebrow">Latest update</span>
+          <h3>Guidelines on every page, live components beside them</h3>
+          <p className="soft">Every page now has guidelines: when and how to use the part, with do and don't examples. Each of the 13 component pages also has a Playground tab that shows the real coded component in each of its states.</p>
+        </div>
+        <div className="shot-pair" style={{ marginTop: "32px" }}>
+          <figure className="evidence shot">
+            <img src="assets/ds/coded-guidelines.png" width="1760" height="1100" alt="The Guidelines tab of the Button page: how to choose a button style, with a do example of Cancel beside Save and a don't example of two primary buttons side by side" loading="lazy" />
+            <figcaption>Guidelines: when to use each style, with do and don't examples.</figcaption>
+          </figure>
+          <figure className="evidence shot">
+            <img src="assets/ds/coded-playground.png" width="1760" height="1100" alt="The Playground tab of the Button page: live coded primary and secondary buttons in active, disabled and destructive states" loading="lazy" />
+            <figcaption>Playground: the coded button in each of its states.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -311,12 +330,12 @@ export default function SystemPage() {
               <span>component families, from app bars to chat bubbles</span>
             </div>
             <div className="stat">
-              <strong>2</strong>
-              <span>modes, light and dark, from one set of tokens</span>
+              <strong>36</strong>
+              <span>colour roles, each with a light and a dark value</span>
             </div>
             <div className="stat">
-              <strong>2025</strong>
-              <span>first published, and updated ever since</span>
+              <strong>19</strong>
+              <span>pages of guidelines, from colour to chat bubbles</span>
             </div>
           </div>
         </div>
